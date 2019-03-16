@@ -15,11 +15,11 @@ Using the official FIU API we were able to obtain real time information.
 Some of the standard information was the current percentage capacity of which the garages were full at.
 
 ## Technologies Utilized
-*HTML
-*CSS
-*Javascript
-*React
-*ReactStrap
-*BootStrap
-*FIU API
-*AJAX
+* HTML
+* CSS
+* Javascript
+* React
+* ReactStrap
+* BootStrap
+* FIU API
+* AJAX
