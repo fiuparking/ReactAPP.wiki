@@ -23,3 +23,10 @@ Some of the standard information was the current percentage capacity of which th
 * BootStrap
 * FIU API
 * AJAX
+
+## Hardships
+* Due to limited knowledge at the parking department this became a recon mission.
+* No tech savvy users found within the FIU parking department.
+* Had to look through internet traffic to find out API gateways leading to finding functional realtime API.
+* Pg5 Overflow parking Information UNAVAILABLE
+* Learned React, ReactStrap, Bootstrap and applied to fulfill this project
